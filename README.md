@@ -147,6 +147,7 @@ This helps identify the **housing composition of each area**.
 * Matplotlib
 * BeautifulSoup
 * Regular Expressions
+* Glob2
 
 ---
 
